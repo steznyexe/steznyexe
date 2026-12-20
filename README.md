@@ -6,7 +6,7 @@
   <img src="./assets/divisor.svg" width="100%" alt=""/>
 </div>
 
-## ✦ Sobre mim
+<img src="./assets/titulo-sobre.svg" height="56" alt="Sobre mim"/>
 
 Um arquivo pessoal dos meus pensamentos, interesses e criações.
 Gosto de **terror psicológico**, **histórias densas** e de **arte**.
@@ -20,7 +20,7 @@ Gosto de **terror psicológico**, **histórias densas** e de **arte**.
   <img src="./assets/divisor.svg" width="100%" alt=""/>
 </div>
 
-## ✦ Biblioteca (stack)
+<img src="./assets/titulo-biblioteca.svg" height="56" alt="Biblioteca (stack)"/>
 
 <div align="center">
 
@@ -37,7 +37,7 @@ Gosto de **terror psicológico**, **histórias densas** e de **arte**.
   <img src="./assets/divisor.svg" width="100%" alt=""/>
 </div>
 
-## ✦ Museu (estatísticas)
+<img src="./assets/titulo-museu.svg" height="56" alt="Museu (estatísticas)"/>
 
 <div align="center">
 <table>
@@ -59,7 +59,7 @@ Gosto de **terror psicológico**, **histórias densas** e de **arte**.
   <img src="./assets/divisor.svg" width="100%" alt=""/>
 </div>
 
-## ✦ A Casa da Linha Morta
+<img src="./assets/titulo-clm.svg" height="56" alt="A Casa da Linha Morta"/>
 
 <div align="center">
   <img src="./assets/ceu-vermelho.gif" width="100%" alt="Céu vermelho"/>
@@ -76,7 +76,7 @@ Se quiser conversar sobre a história por trás dele, ou sobre o livro que estou
   <img src="./assets/divisor.svg" width="60%" alt=""/>
 </div>
 
-## ✦ Laboratório (projetos em destaque)
+<img src="./assets/titulo-laboratorio.svg" height="56" alt="Laboratório (projetos em destaque)"/>
 
 <div align="center">
 
@@ -88,7 +88,7 @@ Se quiser conversar sobre a história por trás dele, ou sobre o livro que estou
   <img src="./assets/divisor.svg" width="60%" alt=""/>
 </div>
 
-## ✦ Livro de visitas (contato)
+<img src="./assets/titulo-visitas.svg" height="56" alt="Livro de visitas (contato)"/>
 
 <div align="center">
 
